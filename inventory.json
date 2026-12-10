@@ -1,0 +1,5 @@
+[
+  {"id": "CAM-001", "name": "Камера", "status": "available"},
+  {"id": "MIC-001", "name": "Микрофон", "status": "loaned"},
+  {"id": "LGT-001", "name": "Световая панель", "status": "maintenance"}
+]
