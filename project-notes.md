@@ -1,1 +1,1 @@
-Статусы оборудования в CLI: available, loaned, maintenance.
+Статусы оборудования: свободно (available), на руках (loaned), в ремонте (maintenance).
